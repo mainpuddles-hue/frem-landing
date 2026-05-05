@@ -1,0 +1,286 @@
+{
+  "meta": {
+    "title": "Frem — Local events in the Nordics",
+    "description": "Follow your favorite bars, clubs, and organizers. Get notified the moment they post something — and buy tickets with one click."
+  },
+  "nav": {
+    "home": "Home",
+    "forOrganizers": "For Organizers",
+    "info": "Info",
+    "joinWaitlist": "Join Waitlist"
+  },
+  "hero": {
+    "titleA": "Nordic local events. In one place.",
+    "titleB": "Never miss what's happening near you again.",
+    "subtitle": "Follow your favorite bars, clubs, and organizers. Get notified the moment they post something — and buy tickets with one click.",
+    "ctaPrimary": "Join the waitlist",
+    "ctaSecondary": "I'm an organizer"
+  },
+  "problem": {
+    "title": "Do you have this problem?",
+    "attendee": {
+      "label": "For event-goers",
+      "text": "You scrolled Instagram yesterday. Today your friend said 'the gig at Liberty or Death was epic last night', and you were at home. The algorithm didn't show you the story.",
+      "cta": "Frem solves this — show me how"
+    },
+    "organizer": {
+      "label": "For organizers",
+      "text": "You post on Instagram 3 days before your event. Stories disappear in 24h. Capacity is managed at the door. The Stripe link is in your bio, but half of your guests forget to check.",
+      "cta": "Frem solves this — show me how"
+    }
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "steps": {
+      "1": {
+        "title": "Organizer creates a profile",
+        "description": "Description, photo, brand, location"
+      },
+      "2": {
+        "title": "Add an event",
+        "description": "Time, place, price, capacity, description"
+      },
+      "3": {
+        "title": "Fans follow and get notifications",
+        "description": "Like on Instagram, but these don't disappear"
+      },
+      "4": {
+        "title": "Attendees buy tickets in-app",
+        "description": "Stripe + MobilePay + Apple Pay"
+      },
+      "5": {
+        "title": "QR code entry",
+        "description": "No paper, no lines, no 'is this your Stripe link?'"
+      }
+    }
+  },
+  "whyFrem": {
+    "title": "Frem was built to complement Instagram, not replace it.",
+    "subtitle": "Keep Instagram. Add Frem for what Instagram can't do.",
+    "columns": {
+      "igGood": "What Instagram does well",
+      "igMissing": "What Instagram doesn't do",
+      "fremSolves": "What Frem solves"
+    },
+    "rows": {
+      "reach": { "ig": "Reach your fans", "missing": "Keep info persistent", "frem": "Persistent event listings" },
+      "marketing": { "ig": "Visual marketing", "missing": "Capacity limits", "frem": "Capacity per event" },
+      "stories": { "ig": "Stories and reels", "missing": "Native ticketing", "frem": "Stripe + MobilePay natively" },
+      "algorithm": { "ig": "Algorithm helps growth", "missing": "RSVP confirmations", "frem": "Push notification + calendar sync" },
+      "brand": { "ig": "Brand building", "missing": "Discovery for new fans", "frem": "Hyperlocal feed" }
+    }
+  },
+  "audiences": {
+    "title": "Who is Frem for?",
+    "attendees": {
+      "title": "Event-goers",
+      "description": "One feed for all your followed venues. No disappearing stories, no missed events."
+    },
+    "organizers": {
+      "title": "Small organizers",
+      "description": "Cafés, bars, courses, clubs — get the tools Instagram doesn't offer, while Instagram stays your main channel."
+    },
+    "communities": {
+      "title": "Communities & individuals",
+      "description": "Whether it's a yoga evening, book club, or scout parents' meeting — Frem supports events of all sizes."
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": {
+      "replaceIg": {
+        "q": "Does Frem replace Instagram?",
+        "a": "No. Frem complements Instagram. On Instagram, you build your brand and reach fans. On Frem, you sell tickets, manage capacity, and get fans to confirm attendance in advance."
+      },
+      "launch": {
+        "q": "When does the app launch?",
+        "a": "Beta in Helsinki fall 2026, expanding to the Nordics in 2027."
+      },
+      "pricing": {
+        "q": "Is it free for organizers?",
+        "a": "Basic tier always free. We charge 5% + Stripe fees on ticket sales. Premium subscription coming later."
+      },
+      "categories": {
+        "q": "What categories are supported?",
+        "a": "Local public events: gigs, courses, restaurant evenings, sports, culture, communities. For private parties, there's Partiful. For B2B conferences, Luma."
+      },
+      "whyNow": {
+        "q": "Why now, not 2 years ago?",
+        "a": "In the Nordic App Store, Lippu.fi rose +76 ranks, Pinchos +125. Luma is growing 5x/year. Nordic local organizers need their own tool, and the market is ripe."
+      },
+      "tackbird": {
+        "q": "Isn't this the same as TackBird?",
+        "a": "TackBird was a broader neighborhood platform. Frem is a relaunch of its event section as its own product, with deeper focus on organizer tools. Same team, sharper focus."
+      },
+      "cities": {
+        "q": "Do you operate outside Helsinki?",
+        "a": "Starting in Helsinki fall 2026. Stockholm early 2027, then the Nordics, then DACH."
+      },
+      "luma": {
+        "q": "Is Luma a competitor?",
+        "a": "Luma is a premium product for the tech community, focused on SF/NY/Berlin tech meetups. Frem is consumer life in the Nordics: bars, restaurants, clubs, courses. Different audience."
+      }
+    }
+  },
+  "waitlist": {
+    "title": "Join the waitlist",
+    "tabs": {
+      "attendee": "I'm an attendee",
+      "organizer": "I'm an organizer"
+    },
+    "fields": {
+      "email": "Email",
+      "city": "City",
+      "categories": "What categories interest you?",
+      "organizerType": "Organizer type",
+      "eventsPerMonth": "Events per month",
+      "organizationName": "Organization name",
+      "wantsCall": "Want a 20-min Zoom call with the founder?"
+    },
+    "cities": {
+      "helsinki": "Helsinki",
+      "tampere": "Tampere",
+      "turku": "Turku",
+      "oulu": "Oulu",
+      "stockholm": "Stockholm",
+      "copenhagen": "Copenhagen",
+      "oslo": "Oslo",
+      "other": "Other"
+    },
+    "organizerTypes": {
+      "bar": "Bar/Club",
+      "restaurant": "Restaurant",
+      "cafe": "Café",
+      "course": "Course/Training",
+      "community": "Community/Association",
+      "individual": "Individual",
+      "other": "Other"
+    },
+    "eventsPerMonth": {
+      "1-2": "1–2",
+      "3-5": "3–5",
+      "6-10": "6–10",
+      "11+": "11+"
+    },
+    "categories": {
+      "liveMusic": "Live music",
+      "djNights": "DJ nights",
+      "comedy": "Comedy",
+      "courses": "Courses",
+      "restaurant": "Restaurant events",
+      "culture": "Culture",
+      "community": "Community events"
+    },
+    "submit": "Join waitlist",
+    "submitting": "Submitting...",
+    "success": "Thanks! We sent you a confirmation email. We'll reach out in fall 2026 before the Helsinki launch.",
+    "error": "Something went wrong. Please try again.",
+    "duplicate": "This email is already on the list!"
+  },
+  "footer": {
+    "tagline": "The local events platform for the Nordics.",
+    "privacy": "Privacy",
+    "contact": "Contact",
+    "copyright": "© {year} Frem. All rights reserved."
+  },
+  "organizers": {
+    "hero": {
+      "title": "Keep Instagram. Add Frem.",
+      "subtitle": "Capacity, ticketing, RSVP confirmations, and persistent event listings — in one place. Your fans won't miss things because a story disappeared."
+    },
+    "problems": {
+      "title": "Problems we solve",
+      "stories": {
+        "title": "Stories disappear in 24h",
+        "description": "Why don't your fans who love your venue know about the DJ next weekend? Because you posted a story and it vanished. Frem posts stay as persistent event pages until the event is over."
+      },
+      "stripe": {
+        "title": "Stripe link in bio is broken",
+        "description": "Guests forget, don't check, or show up without a ticket. Frem moves ticketing inside the app with one click."
+      },
+      "capacity": {
+        "title": "Capacity is managed manually",
+        "description": "You count guests at the door, close when full. Frem handles limits automatically."
+      },
+      "rsvp": {
+        "title": "You don't know who's coming",
+        "description": "RSVP on Instagram is a comment poll, the final number is a guess. Frem gives you a real RSVP list + arrival times."
+      },
+      "discovery": {
+        "title": "You can't reach new fans outside Instagram",
+        "description": "The algorithm shows you to existing followers. Frem's feed shows you to anyone searching for your category in your area."
+      }
+    },
+    "features": {
+      "title": "What you get",
+      "profile": "Your own organizer profile — photo, description, social links, custom URL",
+      "fans": "A fan community that gets push notifications when you publish an event",
+      "create": "Create events in under 2 minutes",
+      "tickets": "Ticketing — Stripe + MobilePay + Apple Pay, 5% commission",
+      "capacity": "Capacity limits and waitlist",
+      "checkin": "QR check-in, no paper",
+      "analytics": "Analytics: who came, from which channel, how much revenue",
+      "cohost": "Co-host feature for collaborations",
+      "export": "Email newsletter export"
+    },
+    "pricing": {
+      "title": "Pricing",
+      "free": {
+        "name": "Free",
+        "price": "€0",
+        "description": "Unlimited free events. Profile. Fan community. RSVP management."
+      },
+      "ticketing": {
+        "name": "Ticketing",
+        "price": "5% + Stripe fees",
+        "description": "Per ticket sold. No monthly fee."
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "€19/mo",
+        "description": "Coming 2027. Analytics, sponsorship, custom branding, multi-venue management."
+      }
+    },
+    "comparison": {
+      "title": "Frem vs. Instagram",
+      "features": {
+        "reachFans": "Reach existing fans",
+        "visualMarketing": "Visual marketing",
+        "brandBuilding": "Brand building",
+        "stories": "Stories",
+        "capacity": "Capacity limits",
+        "nativeTicketing": "Native ticketing",
+        "rsvp": "RSVP confirmations",
+        "persistentListings": "Persistent event listings",
+        "pushNotifications": "Push notifications that don't disappear",
+        "discovery": "Discovery for new fans",
+        "eventAnalytics": "Event analytics",
+        "calendarSync": "Calendar sync"
+      }
+    },
+    "cta": {
+      "waitlist": "Join the organizer waitlist",
+      "call": "Book a 20-min chat with us"
+    }
+  },
+  "info": {
+    "title": "About Frem",
+    "story": {
+      "title": "Story",
+      "text": "TackBird's founders Puddles and Waltteri built a neighborhood platform, but noticed that events were its most active part. They decided to focus on it more narrowly under the name Frem."
+    },
+    "team": {
+      "title": "Team",
+      "puddles": "Puddles — CEO / Product",
+      "waltteri": "Waltteri Havola — CTO"
+    },
+    "contact": {
+      "title": "Contact",
+      "email": "hello@frem.events"
+    },
+    "focus": "Nordic focus, Helsinki-based."
+  },
+  "privacy": {
+    "title": "Privacy Policy"
+  }
+}

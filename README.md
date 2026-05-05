@@ -1,36 +1,124 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Frem Landing Page
 
-## Getting Started
+**Frem** — Pohjolan paikallisten tapahtumien alusta. Pikkujärjestäjien event-stack joka täydentää Instagramia.
 
-First, run the development server:
+## Validation Gate
+
+**Tavoite:** 1 000+ waitlist-rekisteröitynyttä Helsingistä 30 päivässä.
+- Yli 1 000 → jatka MVP-rakentamiseen
+- Alle 1 000 → pivot
+
+**Dashboard:** `/admin` (salasanasuojattu)
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **TypeScript** (strict)
+- **Tailwind CSS** (monochrome design tokens)
+- **next-intl** (FI primary, EN fallback)
+- **Supabase** (waitlist data)
+- **Resend** (confirmation emails)
+- **Plausible Analytics** (GDPR-compliant)
+- **Vercel Analytics** (Web Vitals)
+- **Lucide React** (icons)
+
+## Local Development
 
 ```bash
+# Install dependencies
+npm install
+
+# Copy environment variables
+cp .env.local.example .env.local
+# Fill in your Supabase, Resend, and other keys
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment Variables
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Variable | Description |
+|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | Supabase project URL |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase anonymous key |
+| `RESEND_API_KEY` | Resend API key for emails |
+| `NEXT_PUBLIC_PLAUSIBLE_DOMAIN` | Plausible domain (e.g. `frem.events`) |
+| `NEXT_PUBLIC_HERO_VARIANT` | Hero A/B test variant (`A` or `B`) |
+| `NEXT_PUBLIC_ADMIN_PASSWORD` | Admin dashboard password |
+| `CAL_COM_USERNAME` | Cal.com username for organizer calls |
 
-## Learn More
+## Supabase Setup
 
-To learn more about Next.js, take a look at the following resources:
+Create a new Supabase project (`frem-landing`) and run the migration:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```sql
+create table organizer_waitlist (
+  id uuid default gen_random_uuid() primary key,
+  email text not null unique,
+  organizer_type text not null,
+  events_per_month text not null,
+  city text not null,
+  organization_name text,
+  wants_call boolean default false,
+  created_at timestamptz default now(),
+  source text default 'landing',
+  utm_source text,
+  utm_medium text,
+  utm_campaign text
+);
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+create table attendee_waitlist (
+  id uuid default gen_random_uuid() primary key,
+  email text not null unique,
+  city text not null,
+  interested_categories text[],
+  created_at timestamptz default now(),
+  source text default 'landing',
+  utm_source text,
+  utm_medium text,
+  utm_campaign text
+);
 
-## Deploy on Vercel
+alter table organizer_waitlist enable row level security;
+alter table attendee_waitlist enable row level security;
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+create policy "Allow anon insert organizer" on organizer_waitlist
+  for insert to anon with check (true);
+create policy "Allow anon insert attendee" on attendee_waitlist
+  for insert to anon with check (true);
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deployment
+
+1. Connect repo to Vercel
+2. Set environment variables in Vercel dashboard
+3. Deploy: `git push origin main`
+4. Custom domain: `frem.events` (or fallback)
+
+## Pages
+
+| Path | Description |
+|---|---|
+| `/` | Homepage — hero, problem, how it works, why Frem, audiences, FAQ, waitlist |
+| `/jarjestajille` | B2B pitch for organizers + Cal.com booking |
+| `/info` | Team, story, contact |
+| `/privacy` | GDPR privacy policy |
+| `/admin` | Validation dashboard (password-protected) |
+
+## Localization
+
+- Finnish (`/fi/`) — default
+- English (`/en/`)
+
+Messages are in `messages/fi.json` and `messages/en.json`.
+
+## Roadmap
+
+1. **Now:** Landing page + waitlist validation (30 days)
+2. **If validated:** MVP development (organizer profiles, event listings, ticketing)
+3. **Fall 2026:** Helsinki beta launch
+4. **Early 2027:** Stockholm expansion
+5. **2027:** Nordic expansion, then DACH

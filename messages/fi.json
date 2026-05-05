@@ -1,0 +1,286 @@
+{
+  "meta": {
+    "title": "Frem — Pohjolan paikalliset tapahtumat",
+    "description": "Seuraa lempi-baarejasi, klubejasi ja järjestäjiäsi. Saat ilmoituksen heti kun he julkaisevat jotain — ja ostat lipun yhdellä klikkauksella."
+  },
+  "nav": {
+    "home": "Etusivu",
+    "forOrganizers": "Järjestäjille",
+    "info": "Info",
+    "joinWaitlist": "Liity listalle"
+  },
+  "hero": {
+    "titleA": "Pohjolan paikalliset tapahtumat. Yhdessä paikassa.",
+    "titleB": "Älä enää missaa sitä mitä lähistölläsi tapahtuu.",
+    "subtitle": "Seuraa lempi-baarejasi, klubejasi ja järjestäjiäsi. Saat ilmoituksen heti kun he julkaisevat jotain — ja ostat lipun yhdellä klikkauksella.",
+    "ctaPrimary": "Liity ennakkotietolistalle",
+    "ctaSecondary": "Olen järjestäjä"
+  },
+  "problem": {
+    "title": "Onko sinulla tämä ongelma?",
+    "attendee": {
+      "label": "Tapahtumakävijälle",
+      "text": "Skrollasit Instagramia eilen. Tänään kaverisi sanoi 'lopussa Liberty or Deathin gigi oli kova', ja sä olit kotona. Algoritmi ei näyttänyt sun storya.",
+      "cta": "Frem ratkaisee tämän — näytä miten"
+    },
+    "organizer": {
+      "label": "Järjestäjälle",
+      "text": "Postit Instagramiin tapahtumastasi 3 päivää aikaisemmin. Storyt katoavat 24 h:ssa. Kapasiteetti hoidetaan ovella. Stripe-linkki on bio:ssa, mutta puolet vieraista unohtaa katsoa.",
+      "cta": "Frem ratkaisee tämän — näytä miten"
+    }
+  },
+  "howItWorks": {
+    "title": "Miten toimii",
+    "steps": {
+      "1": {
+        "title": "Järjestäjä luo profiilin",
+        "description": "Kuvaus, kuva, brändi, sijainti"
+      },
+      "2": {
+        "title": "Lisää tapahtuman",
+        "description": "Aika, paikka, hinta, kapasiteetti, kuvaus"
+      },
+      "3": {
+        "title": "Fanit seuraavat ja saavat ilmoitukset",
+        "description": "Kuten Instagramissa, mutta nämä eivät katoa"
+      },
+      "4": {
+        "title": "Osallistujat ostavat liput sovelluksesta",
+        "description": "Stripe + MobilePay + Apple Pay"
+      },
+      "5": {
+        "title": "QR-koodilla sisään",
+        "description": "Ei paperia, ei jonoja, ei 'onks tää sun stripe-linkkiä?'"
+      }
+    }
+  },
+  "whyFrem": {
+    "title": "Frem on luotu täydentämään Instagramia, ei korvaamaan sitä.",
+    "subtitle": "Pidät Instagramin. Lisää Frem siihen mitä Instagram ei tee.",
+    "columns": {
+      "igGood": "Mitä Instagram tekee hyvin",
+      "igMissing": "Mitä Instagram ei tee",
+      "fremSolves": "Mitä Frem ratkaisee"
+    },
+    "rows": {
+      "reach": { "ig": "Tavoittaa fanisi", "missing": "Pidä tieto pysyvästi", "frem": "Persistent event-listings" },
+      "marketing": { "ig": "Visuaalinen markkinointi", "missing": "Kapasiteetin rajaus", "frem": "Kapasiteetti per tapahtuma" },
+      "stories": { "ig": "Stories ja reelsit", "missing": "Lipunmyynti natively", "frem": "Stripe + MobilePay natively" },
+      "algorithm": { "ig": "Algoritmi auttaa kasvua", "missing": "RSVP-vahvistukset", "frem": "Push-ilmoitus + kalenterisync" },
+      "brand": { "ig": "Brand-rakentaminen", "missing": "Discovery uusille faneille", "frem": "Hyperlocal feed" }
+    }
+  },
+  "audiences": {
+    "title": "Kenelle Frem on?",
+    "attendees": {
+      "title": "Tapahtumakävijät",
+      "description": "Yksi feed kaikille seuraamillesi paikoille. Ei katoavia storyjä, ei unohduksia."
+    },
+    "organizers": {
+      "title": "Pikkujärjestäjät",
+      "description": "Kahvilat, baarit, kurssit, klubit — saat työkalut joita Instagram ei tarjoa, samalla kun Instagram pysyy pääkanavanasi."
+    },
+    "communities": {
+      "title": "Yhteisöt ja yksilöt",
+      "description": "Olipa kyseessä jooga-iltama, kirjapiiri tai partion vanhempainilta — Frem tukee kaikenkokoisia tapahtumia."
+    }
+  },
+  "faq": {
+    "title": "Usein kysytyt kysymykset",
+    "items": {
+      "replaceIg": {
+        "q": "Korvaako Frem Instagramin?",
+        "a": "Ei. Frem täydentää Instagramia. Instagramissa rakennat brändiä ja tavoitat faneja. Fremissä myyt liput, hallinnoit kapasiteettia ja saat fanit ilmoittamaan etukäteen."
+      },
+      "launch": {
+        "q": "Milloin sovellus julkaistaan?",
+        "a": "Beta Helsingissä syksyllä 2026, laajennus Pohjolaan 2027."
+      },
+      "pricing": {
+        "q": "Onko tämä ilmainen järjestäjille?",
+        "a": "Perustaso aina ilmainen. Lipunmyynnistä veloitamme 5 % + Stripe-kulut. Premium-tilaus tulee myöhemmin."
+      },
+      "categories": {
+        "q": "Mitä kategorioita tuetaan?",
+        "a": "Paikalliset julkiset tapahtumat: keikat, kurssit, ravintolailtamat, urheilu, kulttuuri, yhteisöt. Yksityisille bileille on Partiful, B2B-konferensseille Luma."
+      },
+      "whyNow": {
+        "q": "Miksi nyt, ei 2 vuotta sitten?",
+        "a": "Pohjolan App Storessa Lippu.fi nousi +76 sijaa, Pinchos +125. Luma kasvaa 5x/vuosi. Pohjolan paikalliset järjestäjät tarvitsevat oman työkalunsa, ja markkina on kypsä."
+      },
+      "tackbird": {
+        "q": "Eikö tämä ole sama kuin TackBird?",
+        "a": "TackBird oli laajempi naapurialusta. Frem on sen tapahtuma-osion uudelleenkäynnistys omana tuotteenaan, syvällisemmin keskittyen järjestäjien työkaluihin. Sama tiimi, terävämpi fokus."
+      },
+      "cities": {
+        "q": "Toimitteko muualla kuin Helsingissä?",
+        "a": "Aloitamme Helsingistä syksyllä 2026. Tukholma kevätalvella 2027, sitten Pohjola, sitten DACH."
+      },
+      "luma": {
+        "q": "Onko Luma kilpailija?",
+        "a": "Luma on tech-yhteisön premium-tuote, fokus SF/NY/Berliini-tech-meetuppeissa. Frem on consumer-life Pohjolassa: baarit, ravintolat, klubit, kurssit. Eri kohderyhmä."
+      }
+    }
+  },
+  "waitlist": {
+    "title": "Liity ennakkotietolistalle",
+    "tabs": {
+      "attendee": "Olen kävijä",
+      "organizer": "Olen järjestäjä"
+    },
+    "fields": {
+      "email": "Sähköposti",
+      "city": "Kaupunki",
+      "categories": "Mitkä kategoriat kiinnostavat?",
+      "organizerType": "Järjestäjätyyppi",
+      "eventsPerMonth": "Tapahtumamäärä/kk",
+      "organizationName": "Yritys/profiili-nimi",
+      "wantsCall": "Haluatko 20 min Zoom-keskustelun perustajan kanssa?"
+    },
+    "cities": {
+      "helsinki": "Helsinki",
+      "tampere": "Tampere",
+      "turku": "Turku",
+      "oulu": "Oulu",
+      "stockholm": "Tukholma",
+      "copenhagen": "Kööpenhamina",
+      "oslo": "Oslo",
+      "other": "Muu"
+    },
+    "organizerTypes": {
+      "bar": "Baari/Klubi",
+      "restaurant": "Ravintola",
+      "cafe": "Kahvila",
+      "course": "Kurssi/koulutus",
+      "community": "Yhteisö/yhdistys",
+      "individual": "Yksityishenkilö",
+      "other": "Muu"
+    },
+    "eventsPerMonth": {
+      "1-2": "1–2",
+      "3-5": "3–5",
+      "6-10": "6–10",
+      "11+": "11+"
+    },
+    "categories": {
+      "liveMusic": "Live-musiikki",
+      "djNights": "DJ-illat",
+      "comedy": "Comedy",
+      "courses": "Kurssit",
+      "restaurant": "Ravintolatapahtumat",
+      "culture": "Kulttuuri",
+      "community": "Yhteisötapahtumat"
+    },
+    "submit": "Liity listalle",
+    "submitting": "Lähetetään...",
+    "success": "Kiitos! Lähetimme sinulle vahvistussähköpostin. Otamme yhteyttä syksyllä 2026 ennen Helsinki-launchia.",
+    "error": "Jokin meni pieleen. Yritä uudelleen.",
+    "duplicate": "Tämä sähköposti on jo listalla!"
+  },
+  "footer": {
+    "tagline": "Pohjolan paikallisten tapahtumien alusta.",
+    "privacy": "Tietosuoja",
+    "contact": "Ota yhteyttä",
+    "copyright": "© {year} Frem. Kaikki oikeudet pidätetään."
+  },
+  "organizers": {
+    "hero": {
+      "title": "Pidä Instagram. Lisää Frem.",
+      "subtitle": "Kapasiteetti, lipunmyynti, RSVP-vahvistukset ja persistent event-listings — yhdessä paikassa. Sun fanit eivät enää missaa juttuja koska story katosi."
+    },
+    "problems": {
+      "title": "Ongelmat joita ratkaisemme",
+      "stories": {
+        "title": "Stories katoavat 24 h:ssa",
+        "description": "Miksi sun fanit, jotka rakastavat sun paikkaa, eivät tiedä että teidän on DJ ensi viikonloppuna? Koska postasit storyna ja se hävisi. Frem-postit pysyvät pysyvinä event-pageina kunnes tapahtuma on ohi."
+      },
+      "stripe": {
+        "title": "Stripe-linkki bio:ssa on huono",
+        "description": "Vieraat unohtaa, eivät ehdi katsoa, fani saapuu paikalle ilman lippua. Frem siirtää lipunmyynnin sisään appiin yhdellä klikkauksella."
+      },
+      "capacity": {
+        "title": "Kapasiteetti on hoidettu manuaalisesti",
+        "description": "Lasket vieraat ovella, suljet kun täynnä. Frem hoitaa rajauksen automaattisesti."
+      },
+      "rsvp": {
+        "title": "Et tiedä kuka tulee",
+        "description": "RSVP on Instagramissa kommentti-kysely, lopullinen luku on arvaus. Frem antaa sinulle todellisen RSVP-listan + saapumisajat."
+      },
+      "discovery": {
+        "title": "Et saa uusia faneja Instagramin ulkopuolelta",
+        "description": "Algoritmi näyttää sinut nykyisille seuraajille. Frem-feed näyttää sinut myös niille jotka etsivät kategoriasi tapahtumia alueellasi."
+      }
+    },
+    "features": {
+      "title": "Mitä saat",
+      "profile": "Oma järjestäjäprofiili — kuva, kuvaus, sosiaaliset linkit, custom URL",
+      "fans": "Faniyhteisö joka saa push-ilmoituksen kun julkaiset tapahtuman",
+      "create": "Tapahtumien luominen alle 2 minuutissa",
+      "tickets": "Lipunmyynti — Stripe + MobilePay + Apple Pay, 5 % provisio",
+      "capacity": "Kapasiteetin rajaaminen ja waitlist",
+      "checkin": "QR-check-in, ei paperia",
+      "analytics": "Analytiikka: kuka tuli, mistä kanavasta, paljonko myynti",
+      "cohost": "Co-host-ominaisuus yhteistyöhön",
+      "export": "Email-newsletter export"
+    },
+    "pricing": {
+      "title": "Hinnoittelu",
+      "free": {
+        "name": "Free",
+        "price": "0 €",
+        "description": "Rajoittamattomat ilmaiset tapahtumat. Profiili. Faniyhteisö. RSVP-hallinta."
+      },
+      "ticketing": {
+        "name": "Lipunmyynti",
+        "price": "5 % + Stripe-kulut",
+        "description": "Per myyty lippu. Ei kuukausimaksua."
+      },
+      "premium": {
+        "name": "Premium",
+        "price": "19 €/kk",
+        "description": "Tulossa 2027. Analytiikka, sponsorointi, custom branding, multi-venue management."
+      }
+    },
+    "comparison": {
+      "title": "Frem vs. Instagram",
+      "features": {
+        "reachFans": "Tavoita olemassa olevat fanit",
+        "visualMarketing": "Visuaalinen markkinointi",
+        "brandBuilding": "Brand-rakentaminen",
+        "stories": "Stories",
+        "capacity": "Kapasiteetin rajaus",
+        "nativeTicketing": "Native lipunmyynti",
+        "rsvp": "RSVP-vahvistukset",
+        "persistentListings": "Persistent event listings",
+        "pushNotifications": "Push-ilmoitukset jotka eivät katoa",
+        "discovery": "Discovery uusille faneille",
+        "eventAnalytics": "Analytiikka tapahtumalle",
+        "calendarSync": "Calendar-sync"
+      }
+    },
+    "cta": {
+      "waitlist": "Liity järjestäjäjonoon",
+      "call": "Varaa 20 min keskustelu kanssamme"
+    }
+  },
+  "info": {
+    "title": "Tietoa Fremistä",
+    "story": {
+      "title": "Tarina",
+      "text": "TackBirdin perustajat Puddles ja Waltteri rakensivat naapurialustan, mutta huomasivat että tapahtumat olivat sen aktiivisin osa. He päättivät keskittyä siihen kapeammin Frem-nimellä."
+    },
+    "team": {
+      "title": "Tiimi",
+      "puddles": "Puddles — CEO / Product",
+      "waltteri": "Waltteri Havola — CTO"
+    },
+    "contact": {
+      "title": "Yhteystiedot",
+      "email": "hello@frem.events"
+    },
+    "focus": "Pohjola-fokus, Helsinki-pohjainen."
+  },
+  "privacy": {
+    "title": "Tietosuojaseloste"
+  }
+}
